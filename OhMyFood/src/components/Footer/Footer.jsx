@@ -5,7 +5,7 @@ function Footer() {
   
 
   return (
-    <>
+    <footer>
       <div class="footerTitle">
           <h2>ohmyfood</h2>
         </div>
@@ -25,7 +25,7 @@ function Footer() {
             <a href="#">Mentions Légales</a>
             <a href="mailto:email@ohmyfood.com">Contact</a>
         </div>
-    </>
+    </footer>
   )
 }
 

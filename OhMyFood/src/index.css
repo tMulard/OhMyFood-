@@ -67,54 +67,6 @@ img {
   I
   I
 */
-footer {
-  display: flex;
-  justify-content: space-between;
-  flex-direction: column;
-  background: #444;
-  max-height: 5%;
-  padding: 20px 20px 0 20px;
-  line-height: 30px;
-  padding: 40px;
-  width: 100%;
-  z-index: 10;
-  position: relative;
-}
-
-.footerLinks {
-  display: flex;
-  justify-content: space-between;
-  flex-direction: column;
-}
-
-footer > div {
-  display: block;
-  color: white;
-  width: 100%;
-}
-
-footer div p {
-  margin: 5px;
-  font-family: "Shrikhand";
-  font-style: normal;
-  font-size: 18px;
-  line-height: 21px;
-  padding-bottom: 10px;
-  color: white;
-}
-
-footer > div a {
-  font-family: "Roboto";
-  font-style: normal;
-  font-size: 16px;
-  line-height: 19px;
-  text-decoration: none;
-  color: white;
-}
-
-.becomePartner > .divLink > i {
-  transform: rotate(315deg);
-}
 
 /* 
 =========================
@@ -127,12 +79,12 @@ Texte: Roboto 25px
 */
 @font-face {
   font-family: "Shrikhand";
-  src: url("../fonts/Shrikhand-Regular.ttf");
+  src: url("./assets/fonts/Shrikhand-Regular.ttf");
   font-display: swap;
 }
 @font-face {
   font-family: "Roboto";
-  src: url("../fonts/Roboto-Regular.ttf");
+  src: url("./assets/fonts/Roboto-Regular.ttf");
   font-display: swap;
 }
 :root {
@@ -459,19 +411,19 @@ I       I
 }
 
 #image1 {
-  background-image: url("../images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg");
+  background-image: url("./assets/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg");
 }
 
 #image2 {
-  background-image: url("../images/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg");
+  background-image: url("./assets/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg");
 }
 
 #image3 {
-  background-image: url("../images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg");
+  background-image: url("./assets/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg");
 }
 
 #image4 {
-  background-image: url("../images/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg");
+  background-image: url("./assets/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg");
 }
 
 .Like {
@@ -859,4 +811,3 @@ IIII
   }
 }
 
-/*# sourceMappingURL=style.css.map */
