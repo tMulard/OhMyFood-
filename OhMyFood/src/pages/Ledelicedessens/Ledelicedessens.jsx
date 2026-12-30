@@ -1,14 +1,16 @@
 
-import ListItem from '../../components/ListItem/ListItem'
+import ListItem from '../../components/ListItem/ListItem.jsx'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faHeart } from '@fortawesome/free-solid-svg-icons'
 import './Ledelicedessens.css'
-
+import image from '../../assets/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg'
 function Ledelicedessens() {
   
 
   return (
     <>
       <div class="RestaurantDisplay">
-        <img src="../assets/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg" />
+        <img src={image} />
 
         <section class="Order">
           <div class="restaurantTitle">
@@ -16,7 +18,7 @@ function Ledelicedessens() {
             <div class="LikeRestaurant">
               <input type="checkbox" id="L8" />
               <label for="L8" id="Li8">
-                <i class="fa-solid fa-heart"></i>
+                <FontAwesomeIcon icon={faHeart} aria-hidden="true" />
               </label>
             </div>
           </div>

@@ -1,7 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter, Routes, Route } from "react-router";
-import {Provider} from "react-redux";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import './index.css'
 
 import Header from './components/Header/Header.jsx'
@@ -16,7 +15,6 @@ import Footer from "./components/Footer/Footer.jsx";
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
-    <Provider>
         <Header />
         <Routes>
           <Route path="/" element={<App />} />
@@ -26,7 +24,6 @@ createRoot(document.getElementById('root')).render(
           <Route path="/lapalettedugout" element={<Lapalettedugout/>} />
         </Routes>
         <Footer />
-    </Provider>
     </BrowserRouter>
   </StrictMode>,
 )

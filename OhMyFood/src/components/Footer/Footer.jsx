@@ -1,5 +1,6 @@
-
 import './Footer.css'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faUtensils, faHandshake } from '@fortawesome/free-solid-svg-icons';
 
 function Footer() {
   
@@ -7,18 +8,18 @@ function Footer() {
   return (
     <footer>
       <div class="footerTitle">
-          <h2>ohmyfood</h2>
+          <h2>OhMyFood</h2>
         </div>
         <div class="footerLinks">
             <div class="proposeRestaurant">
                 <div class="divLink">
-                    <i class="fa fa-utensils" alt="propose"></i>
+                    <FontAwesomeIcon icon={faUtensils} aria-hidden="true" />
                     <a href="#">Proposer un restaurant</a>
                 </div>
             </div>
             <div class="becomePartner">
                 <div class="divLink">
-                    <i class="fa fa-handshake" alt="partner"></i>
+                    <FontAwesomeIcon icon={faHandshake} aria-hidden="true" />
                     <a href="#">Devenir partenaire</a>
                 </div>
             </div>

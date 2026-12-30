@@ -1,6 +1,9 @@
 
 import ListItem from '../../components/ListItem/ListItem'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faHeart } from '@fortawesome/free-solid-svg-icons'
 import './Lapalettedugout.css'
+import image from '../../assets/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg'
 
 function Lapalettedugout() {
   
@@ -8,7 +11,7 @@ function Lapalettedugout() {
   return (
     <>
     <div class="RestaurantDisplay">
-      <img src="../assets/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg" />
+      <img src={image} />
       
       <section class="Order">
         <div class="restaurantTitle">
@@ -16,7 +19,7 @@ function Lapalettedugout() {
           <div class="LikeRestaurant">
             <input type="checkbox" id="L7"/>
             <label for="L7" id="Li7">
-              <i class="fa-solid fa-heart"></i>
+              <FontAwesomeIcon icon={faHeart} aria-hidden="true" />
             </label>
         </div>
         </div>

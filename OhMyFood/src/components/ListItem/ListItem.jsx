@@ -1,4 +1,6 @@
 
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faCircleCheck } from '@fortawesome/free-regular-svg-icons'
 import './ListItem.css'
 
 function ListItem({page, id}) {
@@ -220,7 +222,7 @@ function ListItem({page, id}) {
 
   return (
     <>
-      <div class="ListItem ListItem-{id}">
+      <div class={`ListItem ListItem-${id}`}>
         <input type="checkbox" id={`C${id}`} />
         <label for={`C${id}`} id={`Ci${id}`}>
           <div class="DescriptionText">
@@ -232,7 +234,7 @@ function ListItem({page, id}) {
               <p>{itemPrice}</p>
             </div>
             <div class="CheckIcon">
-              <i class="fa-regular fa-check-circle"></i>
+              <FontAwesomeIcon icon={faCircleCheck} aria-hidden="true" />
             </div>
           </div>
         </label>

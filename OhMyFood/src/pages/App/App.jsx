@@ -1,6 +1,8 @@
 
 import InstructionItemContainer from '../../components/InstructionItemContainer/InstructionItemContainer';
 import RestaurantItem from '../../components/RestaurantItem/RestaurantItem';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faLocationDot } from '@fortawesome/free-solid-svg-icons'
 import './App.css'
 
 function App() {
@@ -13,7 +15,7 @@ function App() {
       </div>
       <section class="Search">
         <div class="City">
-          <i class="fas fa-map-marker-alt fa-lg"></i>
+          <FontAwesomeIcon icon={faLocationDot} size="lg" aria-hidden="true" />
           <p>Paris, Belleville</p>
         </div>
         <div class="Finder">

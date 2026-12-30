@@ -1,6 +1,9 @@
 
 import ListItem from '../../components/ListItem/ListItem';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faHeart } from '@fortawesome/free-solid-svg-icons'
 import './Alafrancaise.css'
+import image from '../../assets/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg'
 
 function Alafrancaise() {
   
@@ -8,7 +11,7 @@ function Alafrancaise() {
   return (
     <>
       <div class="RestaurantDisplay">
-        <img src="../assets/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg" />
+        <img src={image} />
 
         <section class="Order">
           <div class="restaurantTitle">
@@ -16,7 +19,7 @@ function Alafrancaise() {
             <div class="LikeRestaurant">
               <input type="checkbox" id="L5" />
               <label for="L5" id="Li5">
-                <i class="fa-solid fa-heart"></i>
+                <FontAwesomeIcon icon={faHeart} aria-hidden="true" />
               </label>
             </div>
           </div>

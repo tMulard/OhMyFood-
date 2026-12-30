@@ -12,6 +12,13 @@ footer {
   position: relative;
 }
 
+Footer h2 {
+  margin: 0 auto;
+  width: 50%;
+  font-family: "Shrikhand";
+  font-size: 32px;
+}
+
 .footerLinks {
   display: flex;
   justify-content: space-between;
@@ -43,6 +50,6 @@ footer > div a {
   color: white;
 }
 
-.becomePartner > .divLink > i {
+.becomePartner > .divLink > .svg-inline--fa {
   transform: rotate(315deg);
 }

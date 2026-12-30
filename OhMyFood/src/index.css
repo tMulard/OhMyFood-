@@ -57,17 +57,6 @@ img {
   max-width: 100%;
 }
 
-/*
-  IIIIIIIIIIIII
-  I
-  I
-  IIIIIIIII
-  I
-  I
-  I
-  I
-*/
-
 /* 
 =========================
           FONTS
@@ -106,50 +95,8 @@ ______________________________________________________________________
  hover des badges ==> f5edff
  Footer ==> 353535
 */
-/*
-  I       I
-  I       I
-  I       I
-  IIIIIIIII
-  I       I
-  I       I
-  I       I
-  I       I
-*/
-header {
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
-  align-items: center;
-  margin: 0 auto;
-  padding: 20px;
-}
 
-header .logo {
-  width: 100%;
-  background-color: white;
-  margin: 0 auto;
-  text-align: center;
-}
 
-header .logo span {
-  margin: 0 auto;
-  width: 50%;
-  font-family: "Shrikhand";
-  font-size: 32px;
-}
-
-/*
-  IIII
-  I   I
-  I   I
-  I   I
-  IIII
-  I   I
-  I   I
-  I   I
-  IIII
-*/
 body {
   background-color: white;
   font-family: sans-serif;
@@ -187,7 +134,7 @@ p {
   font-family: "Roboto";
 }
 
-i {
+.svg-inline--fa {
   margin: 0 10px;
 }
 
@@ -333,11 +280,11 @@ I       I
   cursor: pointer;
   transition: 0.3s;
 }
-.Instructions:hover i {
+.Instructions:hover .svg-inline--fa {
   color: var(--primary);
 }
 
-.Instructions i {
+.Instructions .svg-inline--fa {
   color: grey;
   padding: 0 20px;
 }
@@ -426,97 +373,7 @@ I       I
   background-image: url("./assets/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg");
 }
 
-.Like {
-  position: absolute;
-  bottom: 15px;
-  right: 10px;
-}
-.Like i {
-  -webkit-text-stroke: 1px #000000;
-  color: white;
-  transition: 1s;
-}
 
-#L1:checked ~ #Li1 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L2:checked ~ #Li2 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L3:checked ~ #Li3 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L4:checked ~ #Li4 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L5:checked ~ #Li5 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L6:checked ~ #Li6 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L7:checked ~ #Li7 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-#L8:checked ~ #Li8 i {
-  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 0px;
-}
-
-.logoRestaurant {
-  display: flex;
-  justify-content: space-between;
-  flex-direction: row;
-  align-items: center;
-  width: 100%;
-  margin: 0 auto;
-  background-color: white;
-  text-align: center;
-}
-.logoRestaurant h1 {
-  margin: 0 auto;
-  width: 50%;
-  font-family: "Shrikhand";
-  font-size: 32px;
-}
 
 /*
 IIII
@@ -567,7 +424,7 @@ IIII
 .restaurantTitle .LikeRestaurant label {
   padding: 0;
 }
-.restaurantTitle .LikeRestaurant label i {
+.restaurantTitle .LikeRestaurant label .svg-inline--fa {
   -webkit-text-stroke: 1px #000000;
   color: rgb(234, 234, 234);
   transition: 1s;
@@ -636,14 +493,14 @@ IIII
   transition: all 0.5s ease;
   padding: 5px 0;
 }
-.ListItem label .CheckDiv i {
+.ListItem label .CheckDiv .svg-inline--fa {
   color: white;
   transition: 0.5s ease;
 }
 .ListItem label:hover .CheckDiv {
   right: 0;
 }
-.ListItem label:hover .CheckDiv i {
+.ListItem label:hover .CheckDiv .svg-inline--fa {
   transform: rotate(360deg);
 }
 .ListItem label:hover .DescriptionText {
@@ -660,7 +517,7 @@ IIII
 .ListItem input:checked + label .CheckDiv {
   right: 0;
 }
-.ListItem input:checked + label .CheckDiv i {
+.ListItem input:checked + label .CheckDiv .svg-inline--fa {
   transform: rotate(360deg);
 }
 

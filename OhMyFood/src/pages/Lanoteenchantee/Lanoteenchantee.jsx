@@ -1,6 +1,9 @@
 
 import ListItem from '../../components/ListItem/ListItem';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faHeart } from '@fortawesome/free-solid-svg-icons'
 import './Lanoteenchantee.css'
+import image from '../../assets/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg'
 
 function Lanoteenchantee() {
   
@@ -8,7 +11,7 @@ function Lanoteenchantee() {
   return (
     <>
       <div class="RestaurantDisplay">
-        <img src="../assets/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg" />
+        <img src={image} />
 
         <section class="Order">
           <div class="restaurantTitle">
@@ -16,7 +19,7 @@ function Lanoteenchantee() {
             <div class="LikeRestaurant">
               <input type="checkbox" id="L6" />
               <label for="L6" id="Li6">
-                <i class="fa-solid fa-heart"></i>
+                <FontAwesomeIcon icon={faHeart} aria-hidden="true" />
               </label>
             </div>
           </div>

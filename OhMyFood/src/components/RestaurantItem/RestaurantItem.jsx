@@ -1,4 +1,6 @@
-import { Link } from 'react-router'
+import { Link } from 'react-router-dom'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faHeart } from '@fortawesome/free-solid-svg-icons'
 import './RestaurantItem.css'
 
 function RestaurantItem({id}) {
@@ -21,8 +23,8 @@ function RestaurantItem({id}) {
         RestaurantLocation = 'République'
       break
     case 4:
-        RestaurantLink = '/latabledesdelices'
-        RestaurantName = 'La table des délices'
+        RestaurantLink = '/ledelicedessens'
+        RestaurantName = 'Le délice des sens'
         RestaurantLocation = 'Bastille'
       break
     default:
@@ -45,10 +47,10 @@ function RestaurantItem({id}) {
                 </div>
               </div>
             </Link>
-            <div class="Like">
+            <div className="Like">
               <input type="checkbox" id={`L${id}`} />
-              <label for={`L${id}`} id={`Li${id}`}>
-                <i class="fa-solid fa-heart"></i>
+              <label htmlFor={`L${id}`} id={`Li${id}`}>
+                <FontAwesomeIcon icon={faHeart} aria-hidden="true" />
               </label>
             </div>
           </div>

@@ -1,0 +1,93 @@
+.Like {
+  position: absolute;
+  bottom: 15px;
+  right: 10px;
+  z-index: 2;
+}
+.Like .svg-inline--fa {
+  color: white;
+  transition: 1s;
+}
+.Like .svg-inline--fa path {
+  stroke: #808080;
+  stroke-width: 2px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+#L1:checked ~ #Li1 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L2:checked ~ #Li2 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L3:checked ~ #Li3 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L4:checked ~ #Li4 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L5:checked ~ #Li5 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L6:checked ~ #Li6 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L7:checked ~ #Li7 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L8:checked ~ #Li8 .svg-inline--fa {
+  background: linear-gradient(to top, #ff79da, #f272da, #e56cdb, #d767db, #c862dc, #b75ddc, #a659dc, #9356dc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+#L1:checked ~ #Li1 .svg-inline--fa,
+#L2:checked ~ #Li2 .svg-inline--fa,
+#L3:checked ~ #Li3 .svg-inline--fa,
+#L4:checked ~ #Li4 .svg-inline--fa,
+#L5:checked ~ #Li5 .svg-inline--fa,
+#L6:checked ~ #Li6 .svg-inline--fa,
+#L7:checked ~ #Li7 .svg-inline--fa,
+#L8:checked ~ #Li8 .svg-inline--fa {
+  background: none;
+  color: var(--primary);
+}
+

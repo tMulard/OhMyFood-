@@ -1,0 +1,39 @@
+header {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header .logo {
+  width: 100%;
+  background-color: white;
+  margin: 0 auto;
+  text-align: center;
+}
+
+header .logo span {
+  margin: 0 auto;
+  width: 50%;
+  font-family: "Shrikhand";
+  font-size: 32px;
+}
+
+.logoRestaurant {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto;
+  background-color: white;
+  text-align: center;
+}
+.logoRestaurant h1 {
+  margin: 0 auto;
+  width: 50%;
+  font-family: "Shrikhand";
+  font-size: 32px;
+}
