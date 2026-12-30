@@ -15,7 +15,7 @@ function Lapalettedugout() {
       
       <section class="Order">
         <div class="restaurantTitle">
-          <h1>La palette du gôut</h1>
+          <h1>La palette du goût</h1>
           <div class="LikeRestaurant">
             <input type="checkbox" id="L7"/>
             <label for="L7" id="Li7">
