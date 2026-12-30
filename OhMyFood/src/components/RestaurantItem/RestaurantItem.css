@@ -1,3 +1,70 @@
+
+.RestaurantItem {
+  position: relative;
+  display: block;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  background-color: white;
+  margin: 2% auto;
+  transition: 0.3s;
+  cursor: pointer;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.05);
+}
+
+.RestaurantItem:hover {
+  box-shadow: 2px 2px 2px rgba(126, 126, 126, 0.493);
+}
+
+.imageRestaurant {
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  width: 100%;
+  height: 200px;
+  position: relative;
+}
+
+.New {
+  background-color: var(--tertiary);
+  font-weight: bold;
+  display: inline-block;
+  padding: 5px 10px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border-radius: 3px;
+}
+
+.descriptionRestaurant {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding: 10px;
+  line-height: 20px;
+}
+
+#image1 {
+  background-image: url("../../assets/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg");
+}
+
+#image2 {
+  background-image: url("../../assets/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg");
+}
+
+#image3 {
+  background-image: url("../../assets/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg");
+}
+
+#image4 {
+  background-image: url("./assets/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg");
+}
+
+
 .Like {
   position: absolute;
   bottom: 15px;
