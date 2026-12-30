@@ -1,15 +1,10 @@
 {
-  "name": "project3",
+  "name": "OhMyFood",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "sass": "sass scss/main.scss css/style.css --watch",
-    "rest": "sass scss/restaurant.scss css/restaurant.css --watch"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tMulard/OC-Projet_3.git"
-  },
-  "dependencies": {
-    "sass": "^1.57.1"
+    "url": "git+https://github.com/tMulard/OhMyFood-.git"
   }
 }
